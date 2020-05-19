@@ -9,10 +9,10 @@
 |Brainstorming     |        |     X       |               |               |               |               |             |
 |Planning          |        |     X       |               |               |               |               |             |
 |Designing         |        |     X       |               |               |               |               |             |
-|Interim 1         |        |     X       |               |               |               |               |             |
+|Interim I         |        |     X       |               |               |               |               |             |
 |Development       |        |     X       |     X        |     X        |     X        |     X       |     X     |
 |Testing           |        |     X       |     X        |     X        |     X        |     X        |     X      |
-|Interim 2         |        |              |               |               |     X        |               |             |
+|Interim II         |        |              |               |               |     X        |               |             |
 |Debugging         |        |              |               |               |     X        |     X        |     X      |
 |Preparing video   |        |              |               |               |               |     X        |     X      |
 |Project Submission|        |              |               |               |               |               |     X      |
