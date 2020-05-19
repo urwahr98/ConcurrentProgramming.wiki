@@ -1,5 +1,3 @@
-Welcome to the ConcurrentProgramming wiki!
-
 **Formation of Group**
 
 This team consists of 4 members:
