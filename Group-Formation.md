@@ -1,15 +1,17 @@
-# Welcome to the ConcurrentProgramming wiki!
+Welcome to the ConcurrentProgramming wiki!
 
-## **Formation of Group**
+**Formation of Group**
 
 This team consists of 4 members:
 
 Team leader : Urwah Bin Mohammed Razip
 
-Team members : 1. Aida Syafiqah Bt Mohd Azli
+Team members : 
 
-               2. Asnida Bt Mohd Jamaluddin
+1. Aida Syafiqah Bt Mohd Azli
 
-               3. Emira Asyikin Bt Abdul Rahim
+2. Asnida Bt Mohd Jamaluddin
+
+3. Emira Asyikin Bt Abdul Rahim
 
 We are students of software engineering. Each of the members has their own skills and talent. Therefore with the formation of this group, we hope can do the best on our concurrent programming assignment project.
