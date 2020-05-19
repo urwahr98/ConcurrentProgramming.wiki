@@ -11,15 +11,15 @@
 3. 1000x1000 map size
 
 **Multithreading**
-- generate t thread which randomly pick a pair of points to add an edge between them
+* generate t thread which randomly pick a pair of points to add an edge between them
 
 **Data Structure**
-- to store the pair of connected points
-- no points can be connected more than once
+* to store the pair of connected points
+* no points can be connected more than once
 
 **Locking**
-- to form an edge with each point can form at most one edge
+* to form an edge with each point can form at most one edge
 
-Output:
-- run for m seconds or any one thread failed to form a single edge after 20 attempts
-- display the number of edges each thread successfully created
+**Output:**
+* run for m seconds or any one thread failed to form a single edge after 20 attempts
+* display the number of edges each thread successfully created
