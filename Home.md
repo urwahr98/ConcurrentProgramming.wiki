@@ -1,4 +1,8 @@
-# Welcome to the ConcurrentProgramming wiki!
+# Welcome to the Concurrent Programming Assignment wiki!
+
+## Assignment Title
+
+Conquering the Nodes
 
 ## Assignment Description
 
