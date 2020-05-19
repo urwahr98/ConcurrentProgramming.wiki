@@ -1,6 +1,6 @@
-Welcome to the ConcurrentProgramming wiki!
+# Welcome to the ConcurrentProgramming wiki!
 
-**Formation of Group**
+## **Formation of Group**
 
 This team consists of 4 members:
 
