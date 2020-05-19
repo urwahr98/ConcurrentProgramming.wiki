@@ -2,15 +2,15 @@
 
 This team consists of 4 members:
 
-Team leader : Urwah Bin Mohammed Razip (17086133)
+Team leader : Urwah Bin Mohammed Razip (17086133/1)
 
 Team members : 
 
-1. Aida Syafiqah Bt Mohd Azli (17118320)
+1. Aida Syafiqah Bt Mohd Azli (17118320/2)
 
-2. Asnida Bt Mohd Jamaluddin (17143275)
+2. Asnida Bt Mohd Jamaluddin (17143275/2)
 
-3. Emira Asyikin Bt Abdul Rahim (17161777)
+3. Emira Asyikin Bt Abdul Rahim (17161777/1)
 
 We are students of software engineering. Each of the members has their own skills and talent. Therefore with the formation of this group, we hope can do the best on our concurrent programming assignment project.
 
