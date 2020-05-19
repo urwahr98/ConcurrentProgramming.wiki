@@ -4,6 +4,10 @@
 
 Conquering the Nodes
 
+## Assignment Purpose
+
+To assess the students’ ability to apply adequate programming skills and use appropriate constructs in the Java language to solve a concurrent problem
+
 ## Assignment Description
 
 You are required to build a simple game using multithreading. The game (your program) accepts three arguments, n, t and m, where n >> t. After receiving the arguments, the program will sequentially create n random points. The points are floating point (floats or doubles) coordinates in a 1000 x 1000 region. NO two points should overlap. Each point is represented as an object containing the coordinates.
