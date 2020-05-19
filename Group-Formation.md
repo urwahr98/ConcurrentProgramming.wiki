@@ -16,7 +16,9 @@ We are students of software engineering. Each of the members has their own skill
 
 ## Role and Responsibilities
 
-| Name | Responsibilities |
-|------|------------------|
-|Urwah |                  |
-|Aida  |                  |
+|     Name     |      Responsibilities      |
+|--------------|----------------------------|
+|Urwah         |                            |
+|Aida          |                            |
+|Asnida        |                            |
+|Emira         |                            |
