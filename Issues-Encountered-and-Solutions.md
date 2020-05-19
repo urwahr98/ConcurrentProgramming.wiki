@@ -1,10 +1,10 @@
 ## Issues Encountered
 
-1. Group Formation
+1. Group Formation : We encountered problems when forming group since we were required to form group during MCO (Movement Control Order) period. 
 
-2. 
+2. Difficult to understand the task 
 
 
 ## Solutions
 
-1. 
+1.  
