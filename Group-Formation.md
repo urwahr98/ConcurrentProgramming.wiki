@@ -1,4 +1,4 @@
-**Formation of Group**
+## Formation of Group
 
 This team consists of 4 members:
 
