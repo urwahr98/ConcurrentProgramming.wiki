@@ -19,7 +19,7 @@ We are students of software engineering. Each of the members has their own skill
 |     Name     |      Responsibilities      |
 |     :---:    |----------------------------|
 |Urwah         |        Major coding        |
-               Managing github branch     
+              | Managing github branch     |
 |Aida          |   Prepare the wiki and testing    |
 |Asnida        |   Prepare the wiki and coding    |
 |Emira         |   Prepare the wiki and coding    |
