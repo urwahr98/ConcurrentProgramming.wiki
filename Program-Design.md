@@ -28,3 +28,6 @@
 **Output:**
 * run for m seconds or any one thread failed to form a single edge after 20 attempts
 * display the number of edges each thread successfully created
+
+# FlowChart of Program
+![Flowchart](https://i.imgur.com/WJKwOXj.png)
