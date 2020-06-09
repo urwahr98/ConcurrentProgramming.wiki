@@ -9,8 +9,8 @@
 |Brainstorming     |        |     /       |               |               |               |               |             |
 |Planning          |        |     /       |               |               |               |               |             |
 |Designing         |        |     /       |               |               |               |               |             |
-|Interim I         |        |     X       |               |               |               |               |             |
-|Development       |        |     X       |     X        |     X        |     X        |     X       |     X     |
+|Interim I         |        |     /       |               |               |               |               |             |
+|Development       |        |     /       |     /        |     /        |     X        |     X       |     X     |
 |Testing           |        |     X       |     X        |     X        |     X        |     X        |     X      |
 |Interim II         |        |              |               |               |     X        |               |             |
 |Debugging         |        |              |               |               |     X        |     X        |     X      |
