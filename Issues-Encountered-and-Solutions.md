@@ -38,5 +38,7 @@ We added another condition to the loop that check whether the termination criter
 
 ### 5. Design program error.
 After going through our design again after we started coding, we realised that there is an error in our program design that is when a thread find the first unpaired point and then a paired point, it will change the status of the first point into paired and proceed to find another first point even if no pairing occured. 
+
 ![thread workflow](https://imgur.com/a/wGszPcU)
+
 The left workflow is the rough intitial workflow of our thread and the right is after we have revised the design. Basically, we added a loop whenever a thread found an unpaired point and then a paired point so it will try to find another unpaired point to pair with.
