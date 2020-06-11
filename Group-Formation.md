@@ -20,5 +20,5 @@ We are students of software engineering. Each of the members has their own skill
 |     :---:    |----------------------------|
 |Urwah Bin Mohammed Razip        |   - Group Leader<br>- Managing Github branches<br>- Classes, Threads and Executor |
 |Aida Syafiqah Bt Mohd Azli         |   - Update Progress in wiki<br>- Data Structure<br>- Design Interface   |
-|Asnida Bt Mohd Jamaluddin       |   - Project Planning<br>- User Input<br>- GUI   |
-|Emira Asyikin Bt Abdul Rahim         |   - Flow chart<br>- GUI    |
+|Asnida Bt Mohd Jamaluddin       |   - Project Planning<br>- User Input<br>- Graphical User Interface (GUI)   |
+|Emira Asyikin Bt Abdul Rahim         |   - Flow chart<br>- Graphical User Interface (GUI)    |
