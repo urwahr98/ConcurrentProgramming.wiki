@@ -8,9 +8,9 @@
 |Create wiki       |     X   |            |               |               |               |               |             |
 |Brainstorming     |     X   |            |               |               |               |               |             |
 |Planning          |     X   |            |               |               |               |               |             |
+|Update Wiki      |      X  |       X      |       X       |     X         |       X       |      X        |     X      |
 |Project Design    |        |     X       |               |               |               |               |             |
 |Interim I         |        |     X       |               |               |               |               |             |
-|Update Wiki      |      X  |       X      |       X       |     X         |       X       |      X        |     X      |
 |Development       |        |     X       |     X        |     X        |     X        |     X       |     X     |
 |Testing           |        |     X       |     X        |     X        |     X        |     X        |     X      |
 |Design GUI        |        |              |     X         |       X       |             |               |             |
