@@ -8,11 +8,15 @@
 |Create wiki       |     X   |            |               |               |               |               |             |
 |Brainstorming     |     X   |            |               |               |               |               |             |
 |Planning          |     X   |            |               |               |               |               |             |
-|Designing         |        |     X       |               |               |               |               |             |
+|Project Design    |        |     X       |               |               |               |               |             |
 |Interim I         |        |     X       |               |               |               |               |             |
+|Update Wiki      |      X  |       X      |       X       |     X         |       X       |      X        |     X      |
 |Development       |        |     X       |     X        |     X        |     X        |     X       |     X     |
 |Testing           |        |     X       |     X        |     X        |     X        |     X        |     X      |
-|Interim II         |        |              |               |               |     X        |               |             |
+|Design GUI        |        |              |     X         |       X       |             |               |             |
+|Develop GUI       |        |              |             |     X        |     X        |     X       |     X     |
+|Interim II        |        |              |               |               |     X        |               |             |
 |Debugging         |        |              |               |               |     X        |     X        |     X      |
 |Preparing video   |        |              |               |               |               |     X        |     X      |
 |Project Submission|        |              |               |               |               |               |     X      |
+
