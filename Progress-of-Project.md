@@ -19,7 +19,7 @@
 
 ## Week 8 (11 May 2020 - 17 May 2020)
 
-On week 9, we manage to form a group of 4 people for this assignment. We created a Whatsapp Group as our medium to have a discussion among group members. We decided to choose Urwah as our group leader. We had our first discussion to understand the assignment given. We also had a discussion on task distribution, project planning, and project design. Urwah (group leader) created a Github repository to update on project progress. 
+On week 8, we manage to form a group of 4 people for this assignment. We created a Whatsapp Group as our medium to have a discussion among group members. We decided to choose Urwah as our group leader. We had our first discussion to understand the assignment given. We also had a discussion on task distribution, project planning, and project design. Urwah (group leader) created a Github repository to update on project progress. 
 
 ## Week 9 (18 May 2020 - 24 May 2020)
 
