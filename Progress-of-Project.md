@@ -25,13 +25,17 @@ On week 8, we manage to form a group of 4 people for this assignment. We created
 
 This week is the first Interim of this assignment. We update Github wiki for the Interim. 
 
+We commit the first push on this week.
+
 ## Week 1o (25 May 2020 - 31 May 2020)
 ## Week 11 (1 June 2020 - 7 June 2020)
 
 ![](https://i.imgur.com/NWGFohi.png)
 
-The image shows the output of the program. There are still some issues with the current program. For the current program, the inputs which are the number of points(n), number of threads(t), and number of seconds to termination(m) are changed by the programmer. We already discussed this issue and decided to improve by asking the user to enter the input.
+The image shows the current output of the program. There are still some issues with the current program. For the current program, the inputs which are the number of points(n), number of threads(t), and number of seconds to termination(m) are changed by the programmer. We already discussed this issue and decided to improve by asking the user to enter the input.
 
 ## Week 12 (8 June 2020 - 14 June 2020)
 
 This week is the second Interim for this assignment. We record a short demo video to show the progress of our project. 
+
+Dr. Chiew gave us the marks for the first Interim. We also received some comments and feedback to improve our wiki for group formation and progress project parts. 
