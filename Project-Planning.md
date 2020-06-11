@@ -13,7 +13,7 @@
 |Interim I         |        |     X       |               |               |               |               |             |
 |Development       |        |     X       |     X        |     X        |     X        |     X       |     X     |
 |Testing           |        |     X       |     X        |     X        |     X        |     X        |     X      |
-|Design GUI        |        |              |     X         |       X       |             |               |             |
+|Design GUI        |        |              |              |       X       |             |               |             |
 |Develop GUI       |        |              |             |     X        |     X        |     X       |     X     |
 |Interim II        |        |              |               |               |     X        |               |             |
 |Debugging         |        |              |               |               |     X        |     X        |     X      |
