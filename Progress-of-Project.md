@@ -4,10 +4,10 @@
 |             |    Week 8   |    Week 9    |    Week 10    |    Week 11    |    Week 12    |    Week 13    |   Week 14   |
 |   :---:     |-------------|--------------|---------------|---------------|---------------|---------------|-------------|
 |Assignment given  |     / |              |               |               |               |               |             | 
-|Group Formation   |        |     /       |               |               |               |               |             |
-|Create wiki       |        |     /       |               |               |               |               |             |
-|Brainstorming     |        |     /       |               |               |               |               |             |
-|Planning          |        |     /       |               |               |               |               |             |
+|Group Formation   |     /   |            |               |               |               |               |             |
+|Create wiki       |    /    |            |               |               |               |               |             |
+|Brainstorming     |     /   |            |               |               |               |               |             |
+|Planning          |     /   |            |               |               |               |               |             |
 |Designing         |        |     /       |               |               |               |               |             |
 |Interim I         |        |     /       |               |               |               |               |             |
 |Development       |        |     /       |     /        |     /        |     X        |     X       |     X     |
@@ -19,12 +19,14 @@
 
 ## Week 8 (11 May 2020 - 17 May 2020)
 
-## Week 9 (18 May 2020 - 24 May 2020)
-
 On week 9, we manage to form a group of 4 people for this assignment. We created a Whatsapp Group as our medium to have a discussion among group members. We decided to choose Urwah as our group leader. We had our first discussion to understand the assignment given. We also had a discussion on task distribution, project planning, and project design. Urwah (group leader) created a Github repository to update on project progress. 
+
+## Week 9 (18 May 2020 - 24 May 2020)
 
 This week is the first Interim of this assignment. We update Github wiki for the Interim. 
 
 ## Week 1o (25 May 2020 - 31 May 2020)
 ## Week 11 (1 June 2020 - 7 June 2020)
 ## Week 12 (8 June 2020 - 14 June 2020)
+
+This week is the second Interim for this assignment. We record a short demo video to show the progress of our project. 
