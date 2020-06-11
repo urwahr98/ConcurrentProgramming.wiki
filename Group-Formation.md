@@ -18,7 +18,7 @@ We are students of software engineering. Each of the members has their own skill
 
 |     Name     |      Responsibilities      |
 |     :---:    |----------------------------|
-|Urwah         |   * Group Leader<br>* Managing Github branches<br> * Threads and Executor |
+|Urwah         |   * Group Leader<br>* Managing Github branches<br> * Classes, Threads and Executor |
 |Aida          |   * Update Progress in wiki<br>*  Data Structure<br>* Design Interface   |
 |Asnida        |   * Project Planning<br>*  User Input<br>* GUI   |
 |Emira         |   * Flow chart<br>*  GUI    |
