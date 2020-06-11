@@ -12,7 +12,7 @@
 Project Design   |        |     /       |               |               |               |               |             |
 |Interim I         |        |     /       |               |               |               |               |             |
 |Development       |        |     /       |     /        |     /        |     X        |     X       |     X     |
-|Testing           |        |     X       |     X        |     X        |     X        |     X        |     X      |
+|Testing           |        |     /       |     /        |     /        |     X        |     X        |     X      |
 |Design GUI          |      |            |              |      /         |               |               |             |
 |Develop GUI          |        |            |               |         X      |       X        |     X          |       X      |
 |Interim II         |        |              |               |               |     X        |               |             |
