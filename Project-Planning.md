@@ -4,10 +4,10 @@
 |             |    Week 8   |    Week 9    |    Week 10    |    Week 11    |    Week 12    |    Week 13    |   Week 14   |
 |   :---:     |-------------|--------------|---------------|---------------|---------------|---------------|-------------|
 |Assignment given  |     X |              |               |               |               |               |             | 
-|Group Formation   |        |     X       |               |               |               |               |             |
-|Create wiki       |        |     X       |               |               |               |               |             |
-|Brainstorming     |        |     X       |               |               |               |               |             |
-|Planning          |        |     X       |               |               |               |               |             |
+|Group Formation   |      X  |           |               |               |               |               |             |
+|Create wiki       |     X   |            |               |               |               |               |             |
+|Brainstorming     |     X   |            |               |               |               |               |             |
+|Planning          |     X   |            |               |               |               |               |             |
 |Designing         |        |     X       |               |               |               |               |             |
 |Interim I         |        |     X       |               |               |               |               |             |
 |Development       |        |     X       |     X        |     X        |     X        |     X       |     X     |
