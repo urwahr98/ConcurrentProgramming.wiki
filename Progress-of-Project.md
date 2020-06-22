@@ -11,12 +11,12 @@
 |Update Wiki    |     /   |        /    |       /        |         /      |         /      |               |             |
 Project Design   |        |     /       |               |               |               |               |             |
 |Interim I         |        |     /       |               |               |               |               |             |
-|Development       |        |     /       |     /        |     /        |     X        |     X       |     X     |
-|Testing           |        |     /       |     /        |     /        |     X        |     X        |     X      |
+|Development       |        |     /       |     /        |     /        |     /        |     /       |     X     |
+|Testing           |        |     /       |     /        |     /        |     /        |     /        |     X      |
 |Design GUI          |      |            |              |      /         |               |               |             |
-|Develop GUI          |        |            |               |         X      |       X        |     X          |       X      |
-|Interim II         |        |              |               |               |     X        |               |             |
-|Debugging         |        |              |               |               |     X        |     X        |     X      |
+|Develop GUI          |        |            |               |         /      |       /        |     /          |       X      |
+|Interim II         |        |              |               |               |     /        |               |             |
+|Debugging         |        |              |               |               |     /        |     /        |     X      |
 |Preparing video   |        |              |               |               |               |     X        |     X      |
 |Project Submission|        |              |               |               |               |               |     X      |
 
@@ -47,3 +47,10 @@ In this week, we start designing the interface for this program.
 This week is the second Interim for this assignment. We record a short demo video to show the progress of our project. 
 
 Dr. Chiew gave us the marks for the first Interim. We also received some comments and feedback to improve our wiki for group formation and the progress of project parts. 
+
+## Week 13 (5 June 2020 - 21 June 2020)
+
+We had designed the GUI for this project. This week we are working on the GUI development. First, we develop the GUI for the inputs which are the number of points(n), number of threads(t), and number of seconds to termination(m). 
+
+
+## Week 14 (22 June 2020 - 23 June 2020)
