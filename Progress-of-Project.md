@@ -50,8 +50,20 @@ Dr. Chiew gave us the marks for the first Interim. We also received some comment
 
 ## Week 13 (5 June 2020 - 21 June 2020)
 
-We had designed the GUI for this project. This week we are working on the GUI development. First, we develop the GUI for the inputs which are the number of points(n), number of threads(t), and number of seconds to termination(m). 
-Then, we developed the GUI for the points and success edges created for each threads. 
+We had designed the GUI for this project. This week we are working on the GUI development. First, we develop the GUI for the inputs which are the number of points(n), the number of threads(t), and the number of seconds to termination(m). 
+Then, we developed the GUI for the points and success edges created for each thread. 
+
+![](https://i.imgur.com/EkEGy6t.png)
+![](https://i.imgur.com/IY3xerv.png)
+![](https://i.imgur.com/09w4l6Y.png)
+
+We also designed a Graphical User Interface for the output that will display successful edges.
+
+![](https://i.imgur.com/T8Vln0V.png)
+
+Example of Graphical User Interface with 4 lines that represent 4 successful edges.
+
+![](https://i.imgur.com/ZRrrdlu.png) 
 
 
 ## Week 14 (22 June 2020 - 23 June 2020)
