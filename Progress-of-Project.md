@@ -18,7 +18,7 @@ Project Design   |        |     /       |               |               |       
 |Interim II         |        |              |               |               |     /        |               |             |
 |Debugging         |        |              |               |               |     /        |     /        |     /      |
 |Preparing video   |        |              |               |               |               |     /        |     /      |
-|Project Submission|        |              |               |               |               |               |     X      |
+|Project Submission|        |              |               |               |               |               |     /     |
 
 ## Week 8 (11 May 2020 - 17 May 2020)
 
