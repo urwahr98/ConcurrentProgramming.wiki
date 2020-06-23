@@ -11,13 +11,13 @@
 |Update Wiki    |     /   |        /    |       /        |         /      |         /      |               |             |
 Project Design   |        |     /       |               |               |               |               |             |
 |Interim I         |        |     /       |               |               |               |               |             |
-|Development       |        |     /       |     /        |     /        |     /        |     /       |     X     |
-|Testing           |        |     /       |     /        |     /        |     /        |     /        |     X      |
+|Development       |        |     /       |     /        |     /        |     /        |     /       |     /     |
+|Testing           |        |     /       |     /        |     /        |     /        |     /        |     /      |
 |Design GUI          |      |            |              |      /         |               |               |             |
-|Develop GUI          |        |            |               |         /      |       /        |     /          |       X      |
+|Develop GUI          |        |            |               |         /      |       /        |     /          |       /      |
 |Interim II         |        |              |               |               |     /        |               |             |
-|Debugging         |        |              |               |               |     /        |     /        |     X      |
-|Preparing video   |        |              |               |               |               |     X        |     X      |
+|Debugging         |        |              |               |               |     /        |     /        |     /      |
+|Preparing video   |        |              |               |               |               |     /        |     /      |
 |Project Submission|        |              |               |               |               |               |     X      |
 
 ## Week 8 (11 May 2020 - 17 May 2020)
@@ -51,6 +51,9 @@ Dr. Chiew gave us the marks for the first Interim. We also received some comment
 ## Week 13 (5 June 2020 - 21 June 2020)
 
 We had designed the GUI for this project. This week we are working on the GUI development. First, we develop the GUI for the inputs which are the number of points(n), number of threads(t), and number of seconds to termination(m). 
+Then, we developed the GUI for the points and success edges created for each threads. 
 
 
 ## Week 14 (22 June 2020 - 23 June 2020)
+
+This week will be the project submission and the due date is on Tuesday 23rd June 2020 at 11.55 p.m. We prepare the video which consists of the program demonstration and individual reflections. In the video, we demonstrate the program and each of the members recorded themselves for the individual reflections. Then we combine the video. For the program code, we export the program code into executable jar file. We also zipped the source code. Then the leader compiles all the files and submitted through spectrum.
